@@ -87,8 +87,8 @@ st.markdown("""
     <img src="C:/Users/Admin/OneDrive/Documents/VennDrawBio/static/logo.png"
          class="thunder-logo">
     <div>
-        <div class="thunder-title">ThunderBio</div>
-        <div class="thunder-subtitle">Volcano Plot Generator</div>
+        <div class="thunder-title">Volcano Plot Generator</div>
+        <div class="thunder-subtitle">ThunderBio</div>
     </div>
 </div>
 """, unsafe_allow_html=True)
